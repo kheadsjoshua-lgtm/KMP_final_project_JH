@@ -1,0 +1,205 @@
+/*
+Keith McDonald Plumbing - Final Project CSS
+Color Scheme:
+Dark Blue: #324b5f
+Medium Blue: #5b8db8
+Light Blue: #e7f0f7
+Tan Accent: #d1a24c
+Off White: #f7f7f7
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e7f0f7;
+    color: #222222;
+    line-height: 1.5;
+}
+
+.wrapper {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    min-height: 100vh;
+    box-shadow: 0 0 8px #777777;
+}
+
+header {
+    background-color: #324b5f;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.1em;
+}
+
+header p {
+    margin: 6px 0 0 0;
+}
+
+.layout {
+    display: flex;
+    align-items: stretch;
+}
+
+nav {
+    width: 210px;
+    background-color: #5b8db8;
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin-bottom: 8px;
+}
+
+nav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #324b5f;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #d1a24c;
+    color: #111111;
+}
+
+main {
+    flex: 1;
+    padding: 22px;
+}
+
+.hero {
+    width: 100%;
+    max-height: 330px;
+    object-fit: cover;
+    border: 3px solid #324b5f;
+    margin-bottom: 14px;
+}
+
+.float-right {
+    float: right;
+    width: 38%;
+    max-width: 330px;
+    margin: 0 0 12px 18px;
+    border: 3px solid #5b8db8;
+}
+
+.card-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 220px;
+    background-color: #f7f7f7;
+    border-left: 6px solid #d1a24c;
+    padding: 14px;
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+}
+
+th {
+    background-color: #324b5f;
+    color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #777777;
+    padding: 10px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+form {
+    background-color: #f7f7f7;
+    padding: 15px;
+    border: 1px solid #bbbbbb;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 4px;
+    border: 1px solid #888888;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background-color: #324b5f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d1a24c;
+    color: #111111;
+}
+
+footer {
+    clear: both;
+    background-color: #324b5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: .9em;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+@media screen and (max-width: 750px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        text-align: center;
+    }
+
+    .float-right {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 12px 0;
+    }
+}
